@@ -1,0 +1,54 @@
+# 1. Seguridad & Configuración
+# Archivos de variables de entorno (¡NUNCA subir claves al repo!)
+.env
+.env.local
+
+# Carpetas de configuración de IDEs
+.vscode/
+.idea/
+
+# 2. Datos (Data Privacy)
+# Ignorar los datos crudos y procesados para no inflar el repo
+# y proteger información sensible.
+data/raw/*
+data/processed/*
+
+# Excepción: Mantener un archivo .gitkeep para que Git rastree la estructura de carpetas
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# 3. Python & Entornos
+# Byte-compiled / Optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos Virtuales (Nombres comunes)
+venv/
+env/
+.venv/
+.env/
+
+# Logs de ejecución
+*.log
+
+# 4. Jupyter Notebooks
+# Checkpoints automáticos de Jupyter (generan ruido en los commits)
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+*.ipynb_checkpoints/
+
+# 5. Power BI & Archivos Temporales
+# Archivos temporales o de recuperación de Power BI
+*.pbix.lock
+*.pbi
+MsDataModel
+
+# NOTA: Los archivos .pbix son binarios y pesados. 
+# Si tu archivo crece mucho, considera usar Git LFS o no subirlo.
+# Descomenta la siguiente línea si NO quieres subir el reporte:
+# *.pbix
+
+# 6. Sistema Operativo
+.DS_Store
+Thumbs.db
